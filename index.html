@@ -183,10 +183,17 @@ function sendWhatsApp(){
     return;
   }
 
-  const url = "https://wa.me/" + WHATSAPP_NUMBER;
+  const message = "مرحبًا مَيسور، لدي استفسار.";
+  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+
   window.open(url, "_blank", "noopener");
   closeCheckout();
 }
+
+  const url = "https://wa.me/" + WHATSAPP_NUMBER;
+  window.open(url, "_blank", "noopener");
+  closeCheckout();
+
   
   function contactWhatsApp(){
     if(WHATSAPP_NUMBER.includes("X")){showToast("أضف رقم واتساب الصحيح داخل الكود أولًا");return;}
